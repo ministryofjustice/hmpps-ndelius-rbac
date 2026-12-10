@@ -1,7 +1,7 @@
-# Role Catalogue generated from RBAC Matrix v6.11.2 at 2026/11/26 12:05:40
+# Role Catalogue generated from RBAC Matrix v6.11.3 at 2026/12/10 14:06:27
 
 dn:cn=ndRoleCatalogue,cn=Users,dc=pcms,dc=internal
-description:RBAC v6.11.2
+description:RBAC v6.11.3
 objectclass: Top
 objectclass: person
 sn: ndRoleCatalogue
@@ -4282,6 +4282,16 @@ uibusinessinteractioncollection:CEMBI001
 objectclass:NDRole
 objectclass:top
 cn:CEMBT001
+
+dn:cn=DHABT001,cn=ndRoleCatalogue,cn=Users,dc=pcms,dc=internal
+description:Data Hub ARNS View
+level1:FALSE
+level2:FALSE
+level3:FALSE
+uibusinessinteractioncollection:DHABI001
+objectclass:NDRole
+objectclass:top
+cn:DHABT001
 
 dn:cn=ESUPBT001,cn=ndRoleCatalogue,cn=Users,dc=pcms,dc=internal
 description:e-Supervision User

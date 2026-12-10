@@ -1,7 +1,7 @@
-# Role Catalogue generated from RBAC Matrix v6.11.2 at 2026/11/26 12:05:40
+# Role Catalogue generated from RBAC Matrix v6.11.3 at 2026/12/10 14:06:28
 
 dn:cn=ndRoleGroups,cn=Users,dc=pcms,dc=internal
-description:RBAC v6.11.2
+description:RBAC v6.11.3
 objectclass: Top
 objectclass: person
 sn:ndRoleGroups
@@ -1161,6 +1161,13 @@ objectclass: NDRoleAssociation
 objectclass: alias
 objectclass: Top
 
+dn:cn=DHABT001,cn=Read Only Mode,cn=ndRoleGroups,cn=Users,dc=pcms,dc=internal
+aliasedobjectname:cn=DHABT001,cn=ndRoleCatalogue,cn=Users,dc=pcms,dc=internal
+cn: DHABT001
+objectclass: NDRoleAssociation
+objectclass: alias
+objectclass: Top
+
 dn:cn=ESUPBT001,cn=Read Only Mode,cn=ndRoleGroups,cn=Users,dc=pcms,dc=internal
 aliasedobjectname:cn=ESUPBT001,cn=ndRoleCatalogue,cn=Users,dc=pcms,dc=internal
 cn: ESUPBT001
@@ -1729,13 +1736,6 @@ objectclass: Top
 dn:cn=NIBT0002,cn=Standard PS User,cn=ndRoleGroups,cn=Users,dc=pcms,dc=internal
 aliasedobjectname:cn=NIBT0002,cn=ndRoleCatalogue,cn=Users,dc=pcms,dc=internal
 cn: NIBT0002
-objectclass: NDRoleAssociation
-objectclass: alias
-objectclass: Top
-
-dn:cn=MAWBT001,cn=Standard PS User,cn=ndRoleGroups,cn=Users,dc=pcms,dc=internal
-aliasedobjectname:cn=MAWBT001,cn=ndRoleCatalogue,cn=Users,dc=pcms,dc=internal
-cn: MAWBT001
 objectclass: NDRoleAssociation
 objectclass: alias
 objectclass: Top
